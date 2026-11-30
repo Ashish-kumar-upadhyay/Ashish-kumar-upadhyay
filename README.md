@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ashish Kumar Upadhyay</h1>
+<!-- <h1 align="center">Hi 👋, I'm Ashish Kumar Upadhyay</h1> -->
 
 <h3 align="center">
 🚀 Full Stack Developer | Freelancer | React & Next.js Enthusiast
