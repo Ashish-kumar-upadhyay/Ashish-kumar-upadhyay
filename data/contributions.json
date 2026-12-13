@@ -1,17 +1,17 @@
 {
   "username": "Ashish-kumar-upadhyay",
-  "generated_at": "2026-12-12T22:03:55Z",
+  "generated_at": "2026-12-13T21:25:56Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 1046,
-  "active_days": 210,
+  "total_contributions": 1032,
+  "active_days": 207,
   "avg_per_active_day": 5.0,
   "current_streak": {
-    "length": 10,
+    "length": 11,
     "start": "2026-12-02",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "longest_streak": {
     "length": 25,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 90
+      "total": 75
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 10
+      "total": 11
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 6,
-      "level": 2
-    },
-    {
-      "date": "2025-12-11",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 2,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 10,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
